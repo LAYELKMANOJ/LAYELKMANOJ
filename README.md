@@ -1,197 +1,173 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0F172A,45:0E7490,100:10B981&text=Layel%20K%20Manoj&fontColor=FFFFFF&fontSize=62&fontAlignY=36&animation=fadeIn&desc=Data%20Analyst%20in%20the%20making&descSize=22&descAlignY=58&descColor=A7F3D0" width="100%" alt="Layel K Manoj" />
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=1100&color=22D3EE&center=true&vCenter=true&width=760&height=44&lines=Turning+raw+data+into+clear+decisions;Python+%C2%B7+SQL+%C2%B7+Excel;CS+Engineering+%40+Amal+Jyothi+College;I+learn+best+by+building+things;Open+to+internships+%26+entry-level+roles" alt="Typing intro" />
-<br/><br/>
- 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://layelkmanoj.pages.dev/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:6366F1,50:EC4899,100:F59E0B&text=Layel%20K%20Manoj&fontColor=FFFFFF&fontSize=60&fontAlignY=36&animation=fadeIn&desc=Data%20Analyst%20in%20training%20%C2%B7%20Level%20up%20every%20day&descSize=20&descAlignY=58&descColor=FFF7ED" width="100%" alt="Layel K Manoj" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=1000&color=EC4899&center=true&vCenter=true&width=760&height=44&lines=Turning+raw+data+into+clear+decisions;Python+%C2%B7+SQL+%C2%B7+Excel;Breaking+things+in+security%2C+building+them+in+code;Open+to+internships+%26+entry-level+roles" alt="Typing intro" />
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://layelkmanoj.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/layelkmanoj/)
-[![Email](https://img.shields.io/badge/EMAIL-0E7490?style=for-the-badge&logo=gmail&logoColor=white)](mailto:layelkmanoj@gmail.com)
-[![Resume](https://img.shields.io/badge/RESUME-0F172A?style=for-the-badge&logo=adobeacrobatreader&logoColor=22D3EE)](https://layelkmanoj.pages.dev/Layel%20K%20Manoj.pdf)
- 
+[![Email](https://img.shields.io/badge/EMAIL-EC4899?style=for-the-badge&logo=gmail&logoColor=white)](mailto:layelkmanoj@gmail.com)
+[![Resume](https://img.shields.io/badge/RESUME-F59E0B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://layelkmanoj.pages.dev/Layel%20K%20Manoj.pdf)
+
 </div>
+
 <br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0F172A,50:22D3EE,100:10B981" width="100%" alt="" />
+
+## 🎮 Player Card
+
+```text
+╔════════════════════════════════════════════════════╗
+║ PLAYER  Layel K Manoj                              ║
+║ CLASS   Data Analyst (in training)                 ║
+║ GUILD   ACM Student Community, Vice Chair          ║
+║ SCHOOL  Amal Jyothi College of Engineering         ║
+║ LEVEL   Year 3 · B.Tech CSE                        ║
+╠════════════════════════════════════════════════════╣
+║ STATS                                              ║
+║ Python        █████████░  89                       ║
+║ Cybersecurity ████████░░  83                       ║
+║ UI / UX       ████████░░  83                       ║
+║ Data Science  ███████░░░  72                       ║
+║ Web Dev       ███████░░░  72                       ║
+║ Java / C++    ███████░░░  67                       ║
+╠════════════════════════════════════════════════════╣
+║ QUEST   Land a data internship                     ║
+║ STATUS  Open to internships & entry-level roles    ║
+╚════════════════════════════════════════════════════╝
+```
+
+> **Behind every number, there's a story worth telling.** I'm a CS student in Kerala who loves the moment a messy dataset turns into a clear answer. I work in **Python, SQL and Excel**, geek out on **cybersecurity** and **design**, and learn best by building things.
+
 <br/>
-## Hey, I'm Layel
- 
-I turn messy data into answers people can act on. I'm a **Computer Science student in Kerala** building a career in **data analytics**, and I'm happiest when there's a dataset to dig into, a question worth answering and a chart that finally makes it click.
- 
-I work in **Python, SQL and Excel**, I'm curious about **cybersecurity** and **design**, and I lead and write with the **ACM student community** as **Vice Chair**.
- 
+
+## 🧭 Quest Log
+
+| Quest | Status | Skills gained |
+|:--|:--:|:--|
+| Dig into real datasets and find the story | 🟢 In progress | Python · SQL · Excel |
+| Build portfolio projects that solve real problems | 🟢 In progress | Analytics · Visualisation |
+| Learn how systems break, so I can secure them | 🟡 Ongoing | Python scripting · Security basics |
+| Lead and write for the ACM community | 🏅 Active | Communication · Teamwork |
+| Land a data analyst internship | 🎯 Main quest | You, hopefully |
+
+<br/>
+
+## 🎒 Inventory
+
 <div align="center">
-![Status](https://img.shields.io/badge/Status-Open%20to%20work-10B981?style=flat-square&labelColor=0F172A)
-![Focus](https://img.shields.io/badge/Focus-Data%20Analytics-22D3EE?style=flat-square&labelColor=0F172A)
-![Learning](https://img.shields.io/badge/Learning-SQL%20%C2%B7%20Visualisation-34D399?style=flat-square&labelColor=0F172A)
-![Base](https://img.shields.io/badge/Based%20in-Kerala%2C%20India-0E7490?style=flat-square&labelColor=0F172A)
- 
-</div>
+
+<img src="https://skillicons.dev/icons?i=py,mysql,pandas,numpy,jupyter,java,cpp,c,js,html,css,git,github,vscode,linux,figma&perline=8" alt="Inventory" />
+
 <br/>
-## What I Do
- 
-<table>
-<tr>
-<td width="25%" valign="top" align="center">
-### 📊
-**Data & Analytics**
- 
-Clean, explore and visualise data to find the story inside it.
- 
-</td>
-<td width="25%" valign="top" align="center">
-### 🔐
-**Cybersecurity**
- 
-Security scripting in Python and learning how systems break.
- 
-</td>
-<td width="25%" valign="top" align="center">
-### 🎨
-**UI / UX**
- 
-Clean, human-centred interfaces designed in Figma.
- 
-</td>
-<td width="25%" valign="top" align="center">
-### ⚙️
-**Development**
- 
-Python, Java and C++ projects, from tools to small games.
- 
-</td>
-</tr>
-</table>
-<br/>
-## Toolkit
- 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=py,mysql,pandas,numpy,jupyter,java,cpp,c,js,html,css,git,github,vscode,linux,figma&theme=dark&perline=8" alt="Toolkit" />
-<br/>
+
 ![Excel](https://img.shields.io/badge/Excel-107C41?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-0E7490?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-EC4899?style=for-the-badge&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-0F172A?style=for-the-badge&logo=figma&logoColor=F24E1E)
- 
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Pygame](https://img.shields.io/badge/Pygame-F59E0B?style=for-the-badge&logo=python&logoColor=white)
+
 </div>
+
 <br/>
-## Skill Snapshot
- 
-<div align="center">
-*Self-rated and rising.*
- 
-</div>
+
+## 🌳 Skill Tree
+
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"xyChart":{"backgroundColor":"#0F172A","titleColor":"#FFFFFF","xAxisLabelColor":"#A7F3D0","xAxisTitleColor":"#A7F3D0","xAxisTickColor":"#22D3EE","xAxisLineColor":"#22D3EE","yAxisLabelColor":"#A7F3D0","yAxisTitleColor":"#A7F3D0","yAxisTickColor":"#22D3EE","yAxisLineColor":"#22D3EE","plotColorPalette":"#10B981,#22D3EE"}}}}%%
-xychart-beta
-    title "Confidence by area"
-    x-axis ["Python", "Cybersec", "UI/UX", "Data Sci", "Web", "Java/C++"]
-    y-axis "Confidence %" 0 --> 100
-    bar [89, 83, 83, 72, 72, 67]
-    line [89, 83, 83, 72, 72, 67]
-```
- 
-<br/>
-## How I Work
- 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0F172A','primaryTextColor':'#FFFFFF','primaryBorderColor':'#22D3EE','lineColor':'#10B981','secondaryColor':'#0E7490','tertiaryColor':'#0F172A','fontFamily':'Segoe UI, Helvetica, Arial'}}}%%
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Helvetica, Arial','lineColor':'#EC4899'}}}%%
 flowchart LR
-    A([Question]) --> B[Collect]
-    B --> C[Clean]
-    C --> D[Analyse]
-    D --> E[Visualise]
-    E --> F([Insight])
-    F -. new question .-> A
-    style A fill:#10B981,stroke:#FFFFFF,color:#0F172A
-    style F fill:#22D3EE,stroke:#FFFFFF,color:#0F172A
+    PY([🐍 Python]) --> DA[📊 Data Analysis]
+    PY --> SEC[🔐 Security Scripting]
+    PY --> GAME[🎮 Pygame]
+    SQL([🗄️ SQL]) --> DA
+    XL([📗 Excel]) --> DA
+    DA --> VIZ[📈 Visualisation]
+    VIZ ==> DS{{🚀 Data Science}}
+    FIG([🎨 Figma]) --> UX[✨ UI / UX]
+    UX -.-> VIZ
+    style PY fill:#6366F1,stroke:#fff,color:#fff
+    style SQL fill:#EC4899,stroke:#fff,color:#fff
+    style XL fill:#107C41,stroke:#fff,color:#fff
+    style FIG fill:#F24E1E,stroke:#fff,color:#fff
+    style DA fill:#8B5CF6,stroke:#fff,color:#fff
+    style VIZ fill:#F59E0B,stroke:#fff,color:#111
+    style SEC fill:#0EA5E9,stroke:#fff,color:#fff
+    style GAME fill:#14B8A6,stroke:#fff,color:#fff
+    style UX fill:#F472B6,stroke:#fff,color:#111
+    style DS fill:#111827,stroke:#F59E0B,color:#fff
 ```
- 
+
 <br/>
-## Projects
- 
+
+## 🛠️ Side Projects
+
 <table>
 <tr>
 <td width="50%" valign="top">
+
 ### 📊 Data Science
 Exploring datasets, building analyses and turning findings into clear visuals.
- 
+
 `Python` `Data Analytics` `Visualization`
- 
+
 </td>
 <td width="50%" valign="top">
+
 ### 🔐 Cybersecurity Toolkit
 A growing collection of security scripts and tools built while learning practical techniques.
- 
+
 `Python` `Cybersecurity` `Automation`
- 
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+
 ### 🎨 UI / UX Designs
 Design experiments focused on clean, intuitive and user-centred experiences.
- 
+
 `Figma` `UI Design` `UX`
- 
+
 </td>
 <td width="50%" valign="top">
+
 ### 🎮 Game Development
 Interactive games built to experiment with mechanics, logic and creative design.
- 
+
 `Python` `Pygame` `Game Logic`
- 
+
 </td>
 </tr>
 </table>
+
 <div align="center">
-[![Explore all projects](https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS%20%E2%86%92-10B981?style=for-the-badge&logoColor=white)](https://layelkmanoj.pages.dev/#projects)
- 
+
+[![See everything](https://img.shields.io/badge/SEE%20ALL%20PROJECTS%20%E2%86%92-EC4899?style=for-the-badge)](https://layelkmanoj.pages.dev/#projects)
+
 </div>
+
 <br/>
-## Find Me on the Map
- 
-```geojson
-{
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "title": "Based in Idukki, Kerala",
-        "description": "Home base. Approximate location.",
-        "marker-color": "#10B981",
-        "marker-size": "large",
-        "marker-symbol": "building"
-      },
-      "geometry": { "type": "Point", "coordinates": [77.14, 9.64] }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "title": "Amal Jyothi College of Engineering",
-        "description": "B.Tech Computer Science & Engineering. Approximate location.",
-        "marker-color": "#0E7490",
-        "marker-size": "large",
-        "marker-symbol": "college"
-      },
-      "geometry": { "type": "Point", "coordinates": [76.8268, 9.5297] }
-    }
-  ]
-}
-```
- 
-<br/>
-## GitHub Dashboard
- 
+
+## 📈 Game Stats
+
 <div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=LAYELKMANOJ&show_icons=true&hide_border=true&bg_color=0F172A&title_color=22D3EE&icon_color=10B981&text_color=E2E8F0&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LAYELKMANOJ&layout=compact&hide_border=true&bg_color=0F172A&title_color=22D3EE&text_color=E2E8F0" alt="Top languages" />
-<img src="https://streak-stats.demolab.com/?user=LAYELKMANOJ&hide_border=true&background=0F172A&ring=22D3EE&fire=10B981&currStreakLabel=A7F3D0&sideLabels=A7F3D0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="Contribution streak" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LAYELKMANOJ&bg_color=0F172A&color=A7F3D0&line=22D3EE&point=FFFFFF&area_color=10B981&area=true&hide_border=true&height=300" width="100%" alt="Contribution activity" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=LAYELKMANOJ&show_icons=true&hide_border=true&bg_color=1E1B4B&title_color=F59E0B&icon_color=EC4899&text_color=E0E7FF&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LAYELKMANOJ&layout=compact&hide_border=true&bg_color=1E1B4B&title_color=F59E0B&text_color=E0E7FF" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=LAYELKMANOJ&hide_border=true&background=1E1B4B&ring=EC4899&fire=F59E0B&currStreakLabel=F59E0B&sideLabels=C7D2FE&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A5B4FC" alt="Contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=LAYELKMANOJ&bg_color=1E1B4B&color=C7D2FE&line=EC4899&point=F59E0B&area_color=EC4899&area=true&hide_border=true&height=300" width="100%" alt="Contribution activity" />
+
 </div>
+
 <br/>
+
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0F172A,45:0E7490,100:10B981&section=footer&text=Let%27s%20build%20something%20great&fontColor=FFFFFF&fontSize=28&fontAlignY=62&animation=fadeIn" width="100%" alt="Let's build something great" />
-**Looking for a data intern or want to collaborate? [layelkmanoj@gmail.com](mailto:layelkmanoj@gmail.com)**
- 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:6366F1,50:EC4899,100:F59E0B&section=footer&text=Ready%20for%20the%20next%20level&fontColor=FFFFFF&fontSize=28&fontAlignY=62&animation=fadeIn" width="100%" alt="Ready for the next level" />
+
+**Hiring a data intern or want to team up? [layelkmanoj@gmail.com](mailto:layelkmanoj@gmail.com)**
+
 </div>
- 
