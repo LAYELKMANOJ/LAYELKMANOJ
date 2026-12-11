@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:4F46E5,45:DB2777,100:F59E0B&text=Layel%20K%20Manoj&fontColor=FFFFFF&fontSize=60&fontAlignY=36&animation=fadeIn&desc=Data%20Analyst%20%C2%B7%20Builder%20%C2%B7%20Community%20Leader&descSize=20&descAlignY=58&descColor=FFF7ED" width="100%" alt="Layel K Manoj" />
  
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=1000&color=DB2777&center=true&vCenter=true&width=780&height=44&lines=Data+Science+Intern+%40+Nest;Vice+Chair+%40+ACM+AJCE+Student+Chapter;3x+hackathon+winner+%C2%B7+Gemini+Campus+Ambassador;Python+%C2%B7+SQL+%C2%B7+Excel+%C2%B7+Figma;Open+to+internships+%26+entry-level+roles" alt="Typing intro" />
- 
+  
 <br/>
  
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://layelkmanoj.pages.dev/)
