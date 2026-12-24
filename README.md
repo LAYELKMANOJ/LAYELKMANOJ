@@ -4,7 +4,7 @@
  
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=1000&color=DB2777&center=true&vCenter=true&width=780&height=44&lines=Data+Science+Intern+%40+Nest;Vice+Chair+%40+ACM+AJCE+Student+Chapter;3x+hackathon+winner+%C2%B7+Gemini+Campus+Ambassador;Python+%C2%B7+SQL+%C2%B7+Excel+%C2%B7+Figma;Open+to+internships+%26+entry-level+roles" alt="Typing intro" />
   
-<br/>
+<br/> 
  
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://layelkmanoj.pages.dev/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/layelkmanoj/)
